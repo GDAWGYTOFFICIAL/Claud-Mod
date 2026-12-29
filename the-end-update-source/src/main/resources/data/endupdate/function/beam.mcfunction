@@ -1,0 +1,2 @@
+summon minecraft:block_display ~ ~ ~ {Tags:["eu.fx"],view_range:10.0f,brightness:{sky:15,block:15},block_state:{id:"minecraft:sea_lantern"},transformation:{translation:[0.2f,1f,0.2f],scale:[0.6f,220f,0.6f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f]}}
+summon minecraft:block_display ~ ~ ~ {Tags:["eu.fx"],view_range:10.0f,brightness:{sky:15,block:15},block_state:{id:"minecraft:magenta_stained_glass"},transformation:{translation:[-0.5f,1f,-0.5f],scale:[2f,220f,2f],left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f]}}
